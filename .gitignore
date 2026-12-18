@@ -1,0 +1,9 @@
+﻿.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+amazon-products.csv
+data/amazon_cleaned.csv
+data/amazon_demand_analysis.csv
+data/amazon_cleaned.parquet
+Power BI/Ecommerce visuals.pbix
